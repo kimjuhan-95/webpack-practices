@@ -6,5 +6,16 @@ module.exports = {
     output: {
         path: path.resolve('public'),
         filename: 'assets/js/main.js'
+    },
+    devServer: {
+        host: '0.0.0.0',
+        port: 9090,
+        static: {
+            directory: path.resolve('public'),
+            watch: false
+        },
+        liveReload: true,
+        compress: true,
+        hot: false
     }
 }
